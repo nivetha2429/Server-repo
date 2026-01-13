@@ -1,0 +1,21 @@
+{
+    "admin": {
+        "version": "v3.10.15",
+        "versionCode": 95,
+        "apk": "/apk/admin-dpc-v3.10.15.apk",
+        "notes": "Fixed Android 12+ QR provisioning by removing BIND_DEVICE_ADMIN permission from setup activities, allowing the system setup wizard to launch them correctly.",
+        "forceUpdate": true
+    },
+    "user": {
+        "version": "3.0.3",
+        "versionCode": 36,
+        "apk": "/apk/user-app-v3.0.3.apk",
+        "updatedAt": "2026-01-10T19:00:00.000Z"
+    },
+    "superadmin": {
+        "version": "3.0.2",
+        "versionCode": 35,
+        "apk": "/apk/superadmin/superadmin-web-v3.0.2.apk",
+        "updatedAt": "2026-01-09T16:35:00.000Z"
+    }
+}
